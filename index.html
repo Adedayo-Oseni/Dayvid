@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excel Pro Forge | Data Analysis Deep Dive</title>
+  <meta name="description" content="A step-by-step Excel deep dive for data analysis professionals, with real-world datasets, guided projects, and visual analytics practice.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="decor decor-a"></div>
+  <div class="decor decor-b"></div>
+  <header class="site-header">
+    <a class="brand" href="#top">Excel Pro Forge</a>
+    <nav class="site-nav">
+      <a href="#framework">Format</a>
+      <a href="#path">Roadmap</a>
+      <a href="#lab">Lab</a>
+      <a href="#datasets">Datasets</a>
+    </nav>
+    <a class="btn small" href="#lab">Start Deep Dive</a>
+  </header>
+
+  <main id="top">
+    <section class="hero reveal">
+      <p class="eyebrow">Data Analysis In Excel</p>
+      <h1>Stop the Noise. Train Like a Pro.</h1>
+      <p class="lead">
+        You already know the basics, so this site skips beginner fluff and focuses on pro-level Excel for serious data analysis.
+        Built in a Stanford-style step format so learning is structured, practical, and hard to forget.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#path">Follow The Pro Path</a>
+        <a class="btn ghost" href="data/excel-pro-lab-sales.csv" download>Download Practice CSV</a>
+      </div>
+      <div class="hero-metrics">
+        <article>
+          <p class="metric-num">12 Weeks</p>
+          <p class="metric-label">Professional Depth Plan</p>
+        </article>
+        <article>
+          <p class="metric-num">3 Labs</p>
+          <p class="metric-label">Real-World Simulation Cycles</p>
+        </article>
+        <article>
+          <p class="metric-num">4 Sources</p>
+          <p class="metric-label">Kaggle + Data.gov Practice</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="framework" class="section reveal">
+      <h2>Stanford-Style Deep Learning Format</h2>
+      <p class="section-intro">
+        Every module follows this same loop so you always know what to do next and why it matters in real data work.
+      </p>
+      <div class="framework-grid">
+        <article>
+          <p class="tag">1. Frame</p>
+          <h3>Business Question First</h3>
+          <p>Start with a concrete decision problem. No random formulas without purpose.</p>
+        </article>
+        <article>
+          <p class="tag">2. Model</p>
+          <h3>Watch A Pro Build</h3>
+          <p>Study the workflow pattern: data cleaning, logic design, output structure, and quality checks.</p>
+        </article>
+        <article>
+          <p class="tag">3. Clone</p>
+          <h3>Replicate Step-by-Step</h3>
+          <p>Rebuild from scratch with checkpoints. This locks in formulas and analytical sequencing.</p>
+        </article>
+        <article>
+          <p class="tag">4. Stress Test</p>
+          <h3>Break and Fix Your Model</h3>
+          <p>Inject bad rows, missing dates, duplicates, and outliers. Train for messy real data.</p>
+        </article>
+        <article>
+          <p class="tag">5. Defend</p>
+          <h3>Explain Decisions Clearly</h3>
+          <p>Present your dashboard and assumptions like an analyst talking to leaders.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="path" class="section reveal">
+      <h2>Step-by-Step To Excel Pro</h2>
+      <p class="section-intro">No beginner detour. This path assumes your fundamentals are already in place.</p>
+
+      <div class="module-list">
+        <details open>
+          <summary>
+            <span>Sprint 1-2: Data Intake and Power Query Mastery</span>
+            <span class="meter" style="--meter: 20%"></span>
+          </summary>
+          <p>Build repeatable ingestion pipelines from CSV exports, web files, and multiple tabs.</p>
+          <ul>
+            <li>Power Query transformations, data typing, merge and append workflows</li>
+            <li>Audit trail columns for data quality checks</li>
+            <li>Deliverable: one-click refreshable cleaned dataset</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>
+            <span>Sprint 3-4: Formula Engineering For Analysis</span>
+            <span class="meter" style="--meter: 40%"></span>
+          </summary>
+          <p>Move from formula usage to formula architecture.</p>
+          <ul>
+            <li>XLOOKUP, INDEX/MATCH patterns, dynamic arrays, LET and LAMBDA</li>
+            <li>Error handling and assumption testing</li>
+            <li>Deliverable: reusable calculation engine sheet</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>
+            <span>Sprint 5-6: Pivot Logic and Data Modeling</span>
+            <span class="meter" style="--meter: 58%"></span>
+          </summary>
+          <p>Build multi-dimensional summaries that answer high-value questions quickly.</p>
+          <ul>
+            <li>Pivot tables with slicers, calculated fields, and timeline filters</li>
+            <li>Data Model basics and relationship mapping</li>
+            <li>Deliverable: management-ready KPI drilldown workbook</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>
+            <span>Sprint 7-8: Visual Storytelling and Executive Dashboards</span>
+            <span class="meter" style="--meter: 75%"></span>
+          </summary>
+          <p>Transform analysis output into clear narratives for non-technical stakeholders.</p>
+          <ul>
+            <li>Chart selection logic, annotation strategy, and visual hierarchy</li>
+            <li>Dashboard layout for speed reading and decision support</li>
+            <li>Deliverable: dashboard with linked filter controls</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>
+            <span>Sprint 9-10: Automation, QA, and Analyst Reliability</span>
+            <span class="meter" style="--meter: 88%"></span>
+          </summary>
+          <p>Make your workbook robust under pressure.</p>
+          <ul>
+            <li>Template design, refresh checklists, and failure-point traps</li>
+            <li>Versioning and documentation habits for team collaboration</li>
+            <li>Deliverable: weekly production reporting workflow</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>
+            <span>Sprint 11-12: Portfolio Capstone and Interview Defense</span>
+            <span class="meter" style="--meter: 100%"></span>
+          </summary>
+          <p>Prove that you can handle messy data and explain business impact with confidence.</p>
+          <ul>
+            <li>End-to-end case study with assumptions, findings, and recommendations</li>
+            <li>Analyst presentation prep and Q&A practice</li>
+            <li>Deliverable: portfolio-grade Excel analysis pack</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="lab" class="section lab reveal">
+      <h2>Graphical Practice Lab</h2>
+      <p class="section-intro">
+        Use this simulation as your model. Then rebuild the same dashboard logic in Excel using Pivot Charts and slicers.
+      </p>
+      <div class="lab-controls">
+        <label for="regionFilter">Region</label>
+        <select id="regionFilter"></select>
+
+        <label for="segmentFilter">Segment</label>
+        <select id="segmentFilter"></select>
+      </div>
+
+      <div class="kpi-grid">
+        <article class="kpi">
+          <p>Total Revenue</p>
+          <h3 id="kpiRevenue">$0</h3>
+        </article>
+        <article class="kpi">
+          <p>Total Profit</p>
+          <h3 id="kpiProfit">$0</h3>
+        </article>
+        <article class="kpi">
+          <p>Average Margin</p>
+          <h3 id="kpiMargin">0%</h3>
+        </article>
+        <article class="kpi">
+          <p>Total Orders</p>
+          <h3 id="kpiOrders">0</h3>
+        </article>
+      </div>
+
+      <div class="chart-card">
+        <canvas id="trendChart" width="900" height="420" aria-label="Revenue and profit trend chart"></canvas>
+      </div>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Region</th>
+              <th>Segment</th>
+              <th>Revenue</th>
+              <th>Profit</th>
+              <th>Margin</th>
+            </tr>
+          </thead>
+          <tbody id="labTable"></tbody>
+        </table>
+      </div>
+      <p class="lab-note">
+        Excel reconstruction challenge: import this CSV, build a Power Query pipeline, create Pivot Tables by month and segment, then replicate the trend chart and KPI cards.
+      </p>
+    </section>
+
+    <section id="datasets" class="section reveal">
+      <h2>Real-Life Dataset Tracks (Kaggle + Data.gov)</h2>
+      <p class="section-intro">
+        Each dataset is selected for analyst-grade workflow practice: cleaning, modeling, dashboarding, and recommendation writing.
+      </p>
+      <div class="dataset-grid">
+        <article>
+          <p class="tag">Kaggle</p>
+          <h3>Store Sales Forecasting</h3>
+          <p>Use time-series features, seasonal pivots, and forecast error checks.</p>
+          <a href="https://www.kaggle.com/competitions/store-sales-time-series-forecasting" target="_blank" rel="noopener noreferrer">Open Dataset</a>
+        </article>
+        <article>
+          <p class="tag">Kaggle</p>
+          <h3>E-Commerce Transactions</h3>
+          <p>Perfect for cohort retention, basket mix, and revenue contribution analysis.</p>
+          <a href="https://www.kaggle.com/datasets/carrie1/ecommerce-data" target="_blank" rel="noopener noreferrer">Open Dataset</a>
+        </article>
+        <article>
+          <p class="tag">Data.gov</p>
+          <h3>Consumer Complaint Database</h3>
+          <p>Train text categorization and complaint trend analysis by product and region.</p>
+          <a href="https://catalog.data.gov/dataset/consumer-complaint-database" target="_blank" rel="noopener noreferrer">Open Dataset</a>
+        </article>
+        <article>
+          <p class="tag">Data.gov</p>
+          <h3>Hospital General Information</h3>
+          <p>Practice scoring, ranking, and benchmarking with public health performance data.</p>
+          <a href="https://catalog.data.gov/dataset/hospital-general-information" target="_blank" rel="noopener noreferrer">Open Dataset</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Your Pro Operating System</h2>
+      <p class="section-intro">Use this weekly routine to avoid endless scrolling and stay in execution mode.</p>
+      <div class="ops-grid">
+        <article>
+          <h3>Monday</h3>
+          <p>Pick one business question and define the data needed.</p>
+        </article>
+        <article>
+          <h3>Tuesday</h3>
+          <p>Clean and structure raw data with Power Query and data validation.</p>
+        </article>
+        <article>
+          <h3>Wednesday</h3>
+          <p>Build formulas and pivots; isolate key drivers of performance.</p>
+        </article>
+        <article>
+          <h3>Thursday</h3>
+          <p>Design visuals and produce executive narrative in one page.</p>
+        </article>
+        <article>
+          <h3>Friday</h3>
+          <p>Stress test assumptions and present findings to someone else.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Excel Pro Forge: Deep, practical training for aspiring professional data analysts.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
